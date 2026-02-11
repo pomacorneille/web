@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inscription Formation</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 400px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+h2{
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2c5364;
+}
+
+input, textarea{
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #2c5364;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #203a43;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h2>Inscription à la Formation</h2>
+
+<form action="https://formsubmit.co/tonemail@gmail.com" method="POST">
+
+<input type="text" name="Nom" placeholder="Nom complet" required>
+<input type="tel" name="Téléphone" placeholder="Numéro WhatsApp" required>
+<input type="email" name="Email" placeholder="Adresse Email" required>
+<input type="text" name="Ville" placeholder="Ville" required>
+
+<textarea name="Motivation" placeholder="Pourquoi voulez-vous suivre cette formation ?" rows="4"></textarea>
+
+<button type="submit">S'inscrire</button>
+
+</form>
+</div>
+
+</body>
+</html>
